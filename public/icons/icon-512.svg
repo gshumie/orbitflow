@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg512" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070913"/>
+    </linearGradient>
+    <linearGradient id="orbit512" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg512)"/>
+  <circle cx="256" cy="256" r="148" stroke="url(#orbit512)" stroke-width="26" stroke-dasharray="640 210" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="80" stroke="#38bdf8" stroke-width="20" stroke-opacity="0.45"/>
+  <circle cx="256" cy="256" r="38" fill="url(#orbit512)"/>
+  <circle cx="384" cy="170" r="24" fill="#22d3ee"/>
+</svg>
