@@ -77,9 +77,20 @@ export function AuthModal({
           onAuthenticated();
           onClose();
         } else {
-          setNotice(
-            "Account created! Check your email to confirm your address, then sign in."
-          );
+          // Attempt immediate sign-in in case email confirmation is disabled
+          const { data: fallbackData } =
+            await supabase.auth.signInWithPassword({
+              email: sanitized.email,
+              password: sanitized.password,
+            });
+          if (fallbackData.session) {
+            onAuthenticated();
+            onClose();
+          } else {
+            setNotice(
+              "Account created! Check your email to confirm your address, then sign in."
+            );
+          }
         }
       }
     } catch {
